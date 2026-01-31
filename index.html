@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- css link -->
+    <link rel="stylesheet" href="common/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <!-- js link -->
+    <script src="common/js/bootstrap.bundle.min.js"></script>
+    <title>Budget App</title>
+    <style>
+        .b-border{
+          border-right: 5px solid #547ef9;
+          border-left: 5px solid #547ef9;  
+        }
+        .b-border i{
+            font-size: 25px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <!-- start upperr section coding -->
+    <div class="container">
+        <div class="row mt-5">
+            <div class="col-md-2"></div>
+            <div class="col-md-8" style="border-top: 5px solid #547ef9;">
+                <div class="row">
+                    <h1 style="color: #547ef9;">Budget Application</h1>
+                    <div class="col-md-4 shadow-lg p-4" style="border-left: 5px solid #547ef9;">
+                        <form class="form">
+                            <input type="number" placeholder="Enter Your Budget" class="form-control mb-3" id="budget">
+                            <button class="btn text-white" style="background-color: #547ef9;" id="budget-btn">Set Budget</button>
+                        </form>
+                    </div>
+                    <div class="col-md-1"></div>
+                    <div class="col-md-7 shadow-lg p-4" style="border-right: 5px solid #547ef9;">
+                        <form class="form">
+                            <input type="text" placeholder="Enter Product Title" class="form-control mb-3" id="title">
+                            <input type="number" placeholder="Enter Product Cost" class="form-control mb-3" id="cost">
+                            <button class="btn text-white" style="background-color: #547ef9;" id="product-btn">Set Product</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-2"></div>
+        </div>
+    <!-- end upperr section coding -->
+    <!-- start middle section coding -->
+     <div class="row">
+        <div class="col-md-2"></div>
+        <div class="col-md-8 p-4 mt-5" style="background-color: #547ef9;">
+            <div class="row">
+                <div class="col-md-4 text-center text-white">
+                    <h4>Total Budget</h4>
+                    <p id="total-budget">0</p>
+                </div>
+                <div class="col-md-4 text-center text-white">
+                    <h4>Total Expence</h4>
+                    <p id="expence">0</p>
+                </div>
+                <div class="col-md-4 text-center text-white">
+                    <h4>Total Balance</h4>
+                    <p id="balance">0</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-2"></div>
+     </div>
+    <!-- end middle section coding -->
+     <div class="row mt-5">
+        <div class="col-md-2"></div>
+        <div class="col-md-8" style="border-top: 5px solid #547ef9;border-bottom: 5px solid #547ef9;">
+           <div id="expence-list">
+                
+           </div>
+        </div>
+        <div class="col-md-2"></div>
+     </div>
+    </div>
+    <script src="js/index.js"></script>
+</body>
+</html>
